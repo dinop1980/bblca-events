@@ -1287,4 +1287,28 @@ DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
  ebaxis.com/bblca/calendar/
 URL:https://bblca.cincwebaxis.com/bblca/calendar/
 END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ca76da57-e191-581a-bdf1-1a617f0c4483
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270102T140000Z
+DTEND:20270102T150000Z
+SUMMARY:ARC Committee Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:84a74993-0944-552f-b1f8-bb4033d866a0
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270109T150000Z
+DTEND:20270109T160000Z
+SUMMARY:ELM Committee Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
 END:VCALENDAR

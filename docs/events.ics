@@ -20919,4 +20919,904 @@ DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
  ebaxis.com/bblca/calendar/
 URL:https://bblca.cincwebaxis.com/bblca/calendar/
 END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:856ad911-484c-5c6d-aef4-834f0d3aa0fe
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261213T160000Z
+DTEND:20261213T220000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:15d678d1-a05e-5afb-81f9-ab45bc80eac1
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261213T160000Z
+DTEND:20261213T214500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:5590f7a4-ef96-57b0-9460-21fd1ba4df76
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261214T140000Z
+DTEND:20261214T150000Z
+SUMMARY:Stretch & Walk Exercise by Video
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:67bed7e4-0867-5071-bec8-31e71c2d1510
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261214T150000Z
+DTEND:20261214T160000Z
+SUMMARY:Line Dancing
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f33f7963-0e2f-5912-8156-12da7a4a8462
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261215T190000Z
+DTEND:20261215T210000Z
+SUMMARY:Book Club Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:1e39b9cc-f5c2-59ee-8641-ca1cb0f60a4c
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261216T173000Z
+DTEND:20261216T190000Z
+SUMMARY:BBLCA Yarners Group
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:1cbb155f-7a73-5d35-8539-c6e5461d3e8a
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+SUMMARY:Mahjong Group
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:9beb1d87-d3e9-562c-9007-6aa0a9a22a51
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261216T180000Z
+DTEND:20261216T190000Z
+SUMMARY:Art Workshop
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:e1d5fa43-91f9-55f1-9709-94bffced6f59
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261216T220000Z
+DTEND:20261217T010000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:04f61c48-3576-5e9b-bcf9-ed1f756cb3fd
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261216T220000Z
+DTEND:20261216T230000Z
+SUMMARY:Water Aerobics
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:d08de12f-3ec2-50aa-87bf-401a2b9a27f8
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261216T220000Z
+DTEND:20261217T010000Z
+SUMMARY:Soup bar
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:70f2c8c5-4e8b-586e-9c75-7521f1ab9000
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261216T230000Z
+DTEND:20261217T004500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:0c9fb11e-40a0-5470-9714-eb24a0596bc4
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261217T140000Z
+DTEND:20261217T150000Z
+SUMMARY:Stretch & Walk Exercise by Video
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:d79a25ab-9fee-551f-963d-4efb279fcd22
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261217T150000Z
+DTEND:20261217T160000Z
+SUMMARY:Line Dancing
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:6f054be2-cd65-5c59-a8d3-2a893db7c0f9
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261217T233000Z
+DTEND:20261218T003000Z
+SUMMARY:AD-HOC Tree & Shrub Committee
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:169c8b8f-d4b3-538a-b7fb-9b1dcb80aec4
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261218T220000Z
+DTEND:20261219T010000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:e7c1c5c4-f705-5727-a2b0-65b39219d01a
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261218T220000Z
+DTEND:20261219T004500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:44a5e08b-7c6f-5da2-946f-76883883b2b6
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261219T150000Z
+DTEND:20261219T220000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:93be18d8-02ad-57f0-9a8e-6cbe5f1e51a1
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261219T150000Z
+DTEND:20261219T160000Z
+SUMMARY:Water Aerobics
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:c0c1d0e4-6b9c-57b3-9a79-b6fd290b6ee1
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261219T160000Z
+DTEND:20261219T214500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:b20fdd35-b13e-5e1f-ad8e-fe89a121bf13
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261220T160000Z
+DTEND:20261220T220000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:4839b031-3105-525f-9c95-7c274d1cee00
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261220T160000Z
+DTEND:20261220T214500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:a3989f44-a27b-5a07-8f93-287f3169ec9f
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261221T140000Z
+DTEND:20261221T150000Z
+SUMMARY:Stretch & Walk Exercise by Video
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:b6363a02-ac06-5a82-9562-a1d2f945afc1
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261221T150000Z
+DTEND:20261221T160000Z
+SUMMARY:Line Dancing
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:9507f510-5ac3-50b2-864c-feff400bebbe
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261223T173000Z
+DTEND:20261223T190000Z
+SUMMARY:BBLCA Yarners Group
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:59b730f9-38c0-538a-a058-d7ff26e6394d
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261223T180000Z
+DTEND:20261223T200000Z
+SUMMARY:Mahjong Group
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:7017e0de-2843-56a4-b60b-ec0cd0fecbd7
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261223T180000Z
+DTEND:20261223T190000Z
+SUMMARY:Art Workshop
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f630a04a-62ac-5d17-ae90-f2e81d5e4f63
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261223T220000Z
+DTEND:20261224T010000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:125f0d53-e78d-57b9-9a1b-2fb70a2a23c4
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261223T220000Z
+DTEND:20261223T230000Z
+SUMMARY:Water Aerobics
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:8f98bbbb-ec2f-5761-9876-fc8c3fd6aa18
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261223T230000Z
+DTEND:20261224T004500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ed3b7c80-ee18-56da-91dc-682385581ff4
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261224T140000Z
+DTEND:20261224T150000Z
+SUMMARY:Stretch & Walk Exercise by Video
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:821f2128-29cc-52ee-bda5-8475a450d6d6
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261224T150000Z
+DTEND:20261224T160000Z
+SUMMARY:Line Dancing
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:0bd77e62-3a0b-5949-a995-617aa2918382
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261225T220000Z
+DTEND:20261226T010000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:215b48f2-3cb6-5ac0-90e9-fba07cea431e
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261225T220000Z
+DTEND:20261226T004500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:a9ac4619-182b-57a0-93f5-e214484e4cee
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261226T150000Z
+DTEND:20261226T220000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:060e91db-e7fb-5efc-8356-2567d57028db
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261226T150000Z
+DTEND:20261226T160000Z
+SUMMARY:Water Aerobics
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:18c4d467-52ff-53a7-bdc3-384632c1e276
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261226T160000Z
+DTEND:20261226T214500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:bdf11415-8cf3-578f-9fd7-9fe89c6f135e
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261226T230000Z
+DTEND:20261227T010000Z
+SUMMARY:Holiday Bingo
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:19c6040d-239c-5add-b3f4-301a0ae212ea
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261227T160000Z
+DTEND:20261227T220000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:692f6df0-8153-558f-9a6f-05e4baf63b9b
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261227T160000Z
+DTEND:20261227T214500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:a4843fff-11f1-5081-91b0-0bb302dfcc29
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261228T140000Z
+DTEND:20261228T150000Z
+SUMMARY:Stretch & Walk Exercise by Video
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:654ba096-9daa-5b19-ae50-b9fa8c1d2358
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261228T150000Z
+DTEND:20261228T160000Z
+SUMMARY:Line Dancing
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:3e173766-fdfb-5d88-8cf2-2d090460e25a
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261230T173000Z
+DTEND:20261230T190000Z
+SUMMARY:BBLCA Yarners Group
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:669e0d77-9c0a-5200-9e67-73b425327b6d
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261230T180000Z
+DTEND:20261230T200000Z
+SUMMARY:Mahjong Group
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:0faaafbc-8a03-5147-85f5-60d600aeaf27
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261230T180000Z
+DTEND:20261230T190000Z
+SUMMARY:Art Workshop
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f1c8a743-94d2-5345-9e10-ccfb6343c04a
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261230T220000Z
+DTEND:20261231T010000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:193a2762-cd93-521e-9a65-a38cf093f954
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261230T220000Z
+DTEND:20261230T230000Z
+SUMMARY:Water Aerobics
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:27a7609b-6022-5c49-b869-94a6cddf4f6a
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261230T230000Z
+DTEND:20261231T004500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f63f29b0-8fd5-5225-b4a8-7700a4f26cfb
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261231T140000Z
+DTEND:20261231T150000Z
+SUMMARY:Stretch & Walk Exercise by Video
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:773a3f53-c9f7-5ba5-a48c-414b024b2760
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261231T150000Z
+DTEND:20261231T160000Z
+SUMMARY:Line Dancing
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:4868e91e-f3ad-5b44-a577-766141db82f0
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20261231T233000Z
+DTEND:20270101T003000Z
+SUMMARY:AD-HOC Tree & Shrub Committee
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ca517074-601a-5e5f-ac13-209f99cb42e1
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270101T220000Z
+DTEND:20270102T010000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:a6f4ef5d-1cdd-5615-ae2d-30bef45bb1b7
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270101T220000Z
+DTEND:20270102T004500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:6bf1ad27-330d-5ce7-af0a-e113b8ea2bf2
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270102T140000Z
+DTEND:20270102T150000Z
+SUMMARY:ARC Committee Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:2def0f19-00c1-52b8-807f-136e0f523255
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270102T150000Z
+DTEND:20270102T220000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:3bdad75f-d89a-56f1-bf5b-64c5d485510c
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270102T150000Z
+DTEND:20270102T160000Z
+SUMMARY:Water Aerobics
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:e0b2e53c-c7b8-5f19-96b7-cfe790326f12
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270102T160000Z
+DTEND:20270102T214500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:baeb55e5-395a-543e-b56a-27418593e3a2
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270103T160000Z
+DTEND:20270103T220000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ab245e1d-40a6-5f65-915c-bd6efac0ea25
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270103T160000Z
+DTEND:20270103T214500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:66653503-7cc9-56ff-b35b-01880e8bfadb
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270104T140000Z
+DTEND:20270104T150000Z
+SUMMARY:Stretch & Walk Exercise by Video
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:127b8d6d-d2a1-5e84-bdc3-126f4d38508e
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270104T150000Z
+DTEND:20270104T160000Z
+SUMMARY:Line Dancing
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:072f016d-9f8b-595e-a861-9a51718d42d9
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270106T173000Z
+DTEND:20270106T190000Z
+SUMMARY:BBLCA Yarners Group
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:f0c35fc1-3951-5c62-9b7a-b766fa73b6e0
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+SUMMARY:Mahjong Group
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:6b5de1c2-3792-55c7-bb07-316bebb54569
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270106T180000Z
+DTEND:20270106T190000Z
+SUMMARY:Art Workshop
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:e2de3727-eee9-510e-b764-978f5d1cda34
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270106T220000Z
+DTEND:20270107T010000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:06b23c48-a8a8-5e4a-9c76-68fe22582613
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270106T220000Z
+DTEND:20270106T230000Z
+SUMMARY:Water Aerobics
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:fa62299a-4284-53a7-a798-406f537ce0d9
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270106T230000Z
+DTEND:20270107T004500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:03df0a02-2e46-5e69-a6ac-8a3ef0d24a86
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270107T140000Z
+DTEND:20270107T150000Z
+SUMMARY:Stretch & Walk Exercise by Video
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:df5d9c9b-97c6-5c4c-a72f-1257f7030cb6
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270107T150000Z
+DTEND:20270107T160000Z
+SUMMARY:Line Dancing
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:ac888d12-4fb0-5c90-b7b7-993c8a2910ec
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270108T220000Z
+DTEND:20270109T010000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:1fdf0a9a-2c56-565c-9f07-fbf22c196716
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270108T220000Z
+DTEND:20270109T004500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:af5b74f5-3b85-57a6-b2e9-8ff4a8b2f8da
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270109T150000Z
+DTEND:20270109T220000Z
+SUMMARY:Recreation Center Building Hours
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:b4139a0e-3569-5e21-a85d-72351c109e38
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270109T150000Z
+DTEND:20270109T160000Z
+SUMMARY:Water Aerobics
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:67231ae8-5b52-5aa3-8a0d-5934ec92eafe
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270109T150000Z
+DTEND:20270109T160000Z
+SUMMARY:ELM Committee Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:790a4fff-301e-5b59-9d7a-71efef83fa7e
+DTSTAMP:20261201T234002Z
+LAST-MODIFIED:20261201T234002Z
+SEQUENCE:0
+DTSTART:20270109T160000Z
+DTEND:20270109T214500Z
+SUMMARY:Open Swim
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
 END:VCALENDAR
