@@ -5,7 +5,7 @@
     <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
     <description>Events from the public BBLCA calendar, including past events observed since archive retention began.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:17:36 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:53:01 -0500</lastBuildDate>
     <item>
       <title>Sep 1, 2025: Tennis Round Robin</title>
       <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
@@ -12425,6 +12425,13 @@
       <pubDate>Tue, 01 Dec 2026 18:40:02 -0500</pubDate>
     </item>
     <item>
+      <title>Dec 24, 2026: Open Swim</title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Thursday, December 24, 2026, 10:00 AM to 4:45 PM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:394_68</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
+    </item>
+    <item>
       <title>Dec 24, 2026: Line Dancing</title>
       <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
       <description>Thursday, December 24, 2026, 10:00 AM to 11:00 AM Eastern time</description>
@@ -12432,17 +12439,17 @@
       <pubDate>Tue, 01 Dec 2026 18:40:02 -0500</pubDate>
     </item>
     <item>
+      <title>Dec 24, 2026: Rec Center Building Hours </title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Thursday, December 24, 2026, 10:00 AM to 5:00 PM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:855</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
+    </item>
+    <item>
       <title>Dec 25, 2026: Recreation Center Building Hours</title>
       <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
       <description>Friday, December 25, 2026, 5:00 PM to 8:00 PM Eastern time</description>
       <guid isPermaLink="false">bblca-calendar-event:389_137</guid>
-      <pubDate>Tue, 01 Dec 2026 18:40:02 -0500</pubDate>
-    </item>
-    <item>
-      <title>Dec 25, 2026: Open Swim</title>
-      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
-      <description>Friday, December 25, 2026, 5:00 PM to 7:45 PM Eastern time</description>
-      <guid isPermaLink="false">bblca-calendar-event:394_68</guid>
       <pubDate>Tue, 01 Dec 2026 18:40:02 -0500</pubDate>
     </item>
     <item>
@@ -12502,6 +12509,55 @@
       <pubDate>Tue, 01 Dec 2026 18:40:02 -0500</pubDate>
     </item>
     <item>
+      <title>Dec 28, 2026: Rec Center Building Hours</title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Monday, December 28, 2026, 11:00 AM to 5:00 PM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:865</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
+    </item>
+    <item>
+      <title>Dec 28, 2026: Open Swim</title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Monday, December 28, 2026, 11:00 AM to 4:45 PM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:867</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
+    </item>
+    <item>
+      <title>Dec 29, 2026: Rec Center Building Hours</title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Tuesday, December 29, 2026, 11:00 AM to 5:00 PM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:866</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
+    </item>
+    <item>
+      <title>Dec 29, 2026: Open Swim</title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Tuesday, December 29, 2026, 11:00 AM to 4:45 PM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:868</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
+    </item>
+    <item>
+      <title>Dec 30, 2026: Recreation Center Building Hours</title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Wednesday, December 30, 2026, 10:00 AM to 5:00 PM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:389_138</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
+    </item>
+    <item>
+      <title>Dec 30, 2026: Water Aerobics</title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Wednesday, December 30, 2026, 10:00 AM to 11:00 AM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:391_69</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
+    </item>
+    <item>
+      <title>Dec 30, 2026: Open Swim</title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Wednesday, December 30, 2026, 11:00 AM to 4:45 PM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:393_69</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
+    </item>
+    <item>
       <title>Dec 30, 2026: BBLCA Yarners Group</title>
       <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
       <description>Wednesday, December 30, 2026, 12:30 PM to 2:00 PM Eastern time</description>
@@ -12523,27 +12579,6 @@
       <pubDate>Tue, 01 Dec 2026 18:40:02 -0500</pubDate>
     </item>
     <item>
-      <title>Dec 30, 2026: Recreation Center Building Hours</title>
-      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
-      <description>Wednesday, December 30, 2026, 5:00 PM to 8:00 PM Eastern time</description>
-      <guid isPermaLink="false">bblca-calendar-event:389_138</guid>
-      <pubDate>Tue, 01 Dec 2026 18:40:02 -0500</pubDate>
-    </item>
-    <item>
-      <title>Dec 30, 2026: Water Aerobics</title>
-      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
-      <description>Wednesday, December 30, 2026, 5:00 PM to 6:00 PM Eastern time</description>
-      <guid isPermaLink="false">bblca-calendar-event:391_69</guid>
-      <pubDate>Tue, 01 Dec 2026 18:40:02 -0500</pubDate>
-    </item>
-    <item>
-      <title>Dec 30, 2026: Open Swim</title>
-      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
-      <description>Wednesday, December 30, 2026, 6:00 PM to 7:45 PM Eastern time</description>
-      <guid isPermaLink="false">bblca-calendar-event:393_69</guid>
-      <pubDate>Tue, 01 Dec 2026 18:40:02 -0500</pubDate>
-    </item>
-    <item>
       <title>Dec 31, 2026: Stretch &amp; Walk Exercise by Video</title>
       <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
       <description>Thursday, December 31, 2026, 9:00 AM to 10:00 AM Eastern time</description>
@@ -12556,6 +12591,20 @@
       <description>Thursday, December 31, 2026, 10:00 AM to 11:00 AM Eastern time</description>
       <guid isPermaLink="false">bblca-calendar-event:51_297</guid>
       <pubDate>Tue, 01 Dec 2026 18:40:02 -0500</pubDate>
+    </item>
+    <item>
+      <title>Dec 31, 2026: Rec Center Building Hours</title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Thursday, December 31, 2026, 10:00 AM to 5:00 PM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:872</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
+    </item>
+    <item>
+      <title>Dec 31, 2026: Open Swim</title>
+      <link>https://bblca.cincwebaxis.com/bblca/calendar/</link>
+      <description>Thursday, December 31, 2026, 10:00 AM to 4:45 PM Eastern time</description>
+      <guid isPermaLink="false">bblca-calendar-event:873</guid>
+      <pubDate>Thu, 03 Dec 2026 14:53:01 -0500</pubDate>
     </item>
     <item>
       <title>Dec 31, 2026: AD-HOC Tree &amp; Shrub Committee</title>

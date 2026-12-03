@@ -4451,13 +4451,13 @@
   },
   "389_138": {
     "event": {
-      "end": "2026-12-30T20:00:00-05:00",
-      "start": "2026-12-30T17:00:00-05:00",
+      "end": "2026-12-30T17:00:00-05:00",
+      "start": "2026-12-30T10:00:00-05:00",
       "title": "Recreation Center Building Hours"
     },
-    "fingerprint": "5eb46e8a690ab62383f967b8201d4e1c30c17f3e9c8b3d81ec630e6728e7e282",
-    "published": "2026-12-01T18:40:02-05:00",
-    "sequence": 0
+    "fingerprint": "6bbdd9f3daf34ff9606e679b3d8aa68d820d052ce7c7dc623292b9ab8c1a4391",
+    "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 1
   },
   "389_139": {
     "event": {
@@ -5761,13 +5761,13 @@
   },
   "391_69": {
     "event": {
-      "end": "2026-12-30T18:00:00-05:00",
-      "start": "2026-12-30T17:00:00-05:00",
+      "end": "2026-12-30T11:00:00-05:00",
+      "start": "2026-12-30T10:00:00-05:00",
       "title": "Water Aerobics"
     },
-    "fingerprint": "db7ac3effef26d163a1d077e5ee36e932c146e5ed9022266812104d354e510c3",
-    "published": "2026-12-01T18:40:02-05:00",
-    "sequence": 0
+    "fingerprint": "8ff26fb7d2a4f07cbdaaf3844e6f49761baf4596548f5195202d7772ab5cc270",
+    "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 1
   },
   "391_7": {
     "event": {
@@ -6341,13 +6341,13 @@
   },
   "393_69": {
     "event": {
-      "end": "2026-12-30T19:45:00-05:00",
-      "start": "2026-12-30T18:00:00-05:00",
+      "end": "2026-12-30T16:45:00-05:00",
+      "start": "2026-12-30T11:00:00-05:00",
       "title": "Open Swim"
     },
-    "fingerprint": "444a2aba0182e7db72ac67dea722ffda15ccf52a794bffc1358eadaabd4d4a14",
-    "published": "2026-12-01T18:40:02-05:00",
-    "sequence": 0
+    "fingerprint": "42a92c2ca4d06859f6192ef79ee786549a2d663be77b6b8f1126c042bae9ed4c",
+    "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 1
   },
   "393_7": {
     "event": {
@@ -6911,13 +6911,13 @@
   },
   "394_68": {
     "event": {
-      "end": "2026-12-25T19:45:00-05:00",
-      "start": "2026-12-25T17:00:00-05:00",
+      "end": "2026-12-24T16:45:00-05:00",
+      "start": "2026-12-24T10:00:00-05:00",
       "title": "Open Swim"
     },
-    "fingerprint": "181ff831cfde5939a74a2b29a20c7df048b0c0cada235cc08b14591db2710f2b",
-    "published": "2026-12-01T18:40:02-05:00",
-    "sequence": 0
+    "fingerprint": "4a0c6adc3fa2ccb104e8d176cde133c568542827f0ebdea9fe9e2659a1fa5d15",
+    "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 1
   },
   "394_69": {
     "event": {
@@ -18177,6 +18177,76 @@
     },
     "fingerprint": "a6577cc4706f8bd09dc03abf19d12dba848e1744f7168ac231b7f5835be11488",
     "published": "2026-11-19T13:57:36-05:00",
+    "sequence": 0
+  },
+  "855": {
+    "event": {
+      "end": "2026-12-24T17:00:00-05:00",
+      "start": "2026-12-24T10:00:00-05:00",
+      "title": "Rec Center Building Hours "
+    },
+    "fingerprint": "1adb8bbd5f68be08546132e43ca1405d28384eede5f0444371f1b4b90a1b6020",
+    "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 0
+  },
+  "865": {
+    "event": {
+      "end": "2026-12-28T17:00:00-05:00",
+      "start": "2026-12-28T11:00:00-05:00",
+      "title": "Rec Center Building Hours"
+    },
+    "fingerprint": "ee71c405e8f5bafb70cae910465140251669d3147dbec508e64ebb059bc2d864",
+    "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 0
+  },
+  "866": {
+    "event": {
+      "end": "2026-12-29T17:00:00-05:00",
+      "start": "2026-12-29T11:00:00-05:00",
+      "title": "Rec Center Building Hours"
+    },
+    "fingerprint": "9ded844a612a5c29214c1a556df8964ca6c856ce8245f268b9a68e13d07dd100",
+    "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 0
+  },
+  "867": {
+    "event": {
+      "end": "2026-12-28T16:45:00-05:00",
+      "start": "2026-12-28T11:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "043e6ab2ac7fe507e675947271943be6f50f6c0af029107b4db9aa1dfb62024e",
+    "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 0
+  },
+  "868": {
+    "event": {
+      "end": "2026-12-29T16:45:00-05:00",
+      "start": "2026-12-29T11:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "0641fb1a299683d70ff4f4733b5b8b7f0c26f7673691ecacdb99e2fc00a50067",
+    "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 0
+  },
+  "872": {
+    "event": {
+      "end": "2026-12-31T17:00:00-05:00",
+      "start": "2026-12-31T10:00:00-05:00",
+      "title": "Rec Center Building Hours"
+    },
+    "fingerprint": "e6259b9b6f9c708114ed9c28d5ce6a9fd3ef331ea87bfde68878a288d5f649a0",
+    "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 0
+  },
+  "873": {
+    "event": {
+      "end": "2026-12-31T16:45:00-05:00",
+      "start": "2026-12-31T10:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "2169fc758e2ab756185ce99dd5b30bf443ea4e9176c57b4dd37598821a6534ad",
+    "published": "2026-12-03T14:53:01-05:00",
     "sequence": 0
   }
 }
