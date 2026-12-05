@@ -21856,6 +21856,18 @@ DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
 URL:https://bblca.cincwebaxis.com/bblca/calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:urn:uuid:3b18837d-f687-5411-b2b1-30bd4e9d7bd4
+DTSTAMP:20261205T074434Z
+LAST-MODIFIED:20261205T074434Z
+SEQUENCE:0
+DTSTART:20270109T140000Z
+DTEND:20270109T150000Z
+SUMMARY:VRC Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:urn:uuid:af5b74f5-3b85-57a6-b2e9-8ff4a8b2f8da
 DTSTAMP:20261201T234002Z
 LAST-MODIFIED:20261201T234002Z
