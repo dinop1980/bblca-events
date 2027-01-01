@@ -1,4 +1,24 @@
 {
+  "1073_0": {
+    "event": {
+      "end": "2027-01-23T10:00:00-05:00",
+      "start": "2027-01-23T09:00:00-05:00",
+      "title": "Community Focus Committee Meeting"
+    },
+    "fingerprint": "1b192b20d419cae5ab73df57ec0c7055a29b5e42cf22e49f3a73b00761b19366",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "1080": {
+    "event": {
+      "end": "2027-02-06T12:00:00-05:00",
+      "start": "2027-02-06T11:00:00-05:00",
+      "title": "Recreation Committee Meeting"
+    },
+    "fingerprint": "ebe2d793190374df541d12809796dfd34f24614b971eb246a0509b32c339538e",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
   "1086": {
     "event": {
       "end": "2027-01-09T10:00:00-05:00",
@@ -7,6 +27,16 @@
     },
     "fingerprint": "413fce019c3ad6f6e27fbe25df57a236460755abff07e598c8b4488c67b3ebd4",
     "published": "2026-12-05T02:44:34-05:00",
+    "sequence": 0
+  },
+  "1091_0": {
+    "event": {
+      "end": "2027-01-16T13:00:00-05:00",
+      "start": "2027-01-16T12:00:00-05:00",
+      "title": "Rental Committee Meeting"
+    },
+    "fingerprint": "9ca3fa694fe0e64340a30d80d51fb6a3290b15a60603b7cb6acf437b205dc1b7",
+    "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   },
   "195_10": {
@@ -147,6 +177,16 @@
     },
     "fingerprint": "27518a08428bffc48d2fc8ac472b42548de625e5ecda54cb18044b895df7908f",
     "published": "2026-12-01T18:40:02-05:00",
+    "sequence": 0
+  },
+  "195_24": {
+    "event": {
+      "end": "2027-01-19T16:00:00-05:00",
+      "start": "2027-01-19T14:00:00-05:00",
+      "title": "Book Club Meeting"
+    },
+    "fingerprint": "23d20b381832427f88470dbc748ad27ddb1fb9900c35ac7dec7b68dadbd0ab47",
+    "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   },
   "195_8": {
@@ -4509,6 +4549,86 @@
     "published": "2026-12-01T18:40:02-05:00",
     "sequence": 0
   },
+  "389_142": {
+    "event": {
+      "end": "2027-01-13T20:00:00-05:00",
+      "start": "2027-01-13T17:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "47fb0e66ef268267eface6b296f3d37af83c6500ddba3938249a0a0812792566",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "389_143": {
+    "event": {
+      "end": "2027-01-15T20:00:00-05:00",
+      "start": "2027-01-15T17:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "320c3ad40fff8946313102136355c629ec65f9c1ca55570b7bd90edd4286c07b",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "389_144": {
+    "event": {
+      "end": "2027-01-20T20:00:00-05:00",
+      "start": "2027-01-20T17:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "ca42c3ba8bacd2e5182c442fc17bdabd191ef502fc6c4d6d1d07074871e503c3",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "389_145": {
+    "event": {
+      "end": "2027-01-22T20:00:00-05:00",
+      "start": "2027-01-22T17:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "d625c40a7825a578ad422522cab9afd2296373748f258f0eb3e35380de6db243",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "389_146": {
+    "event": {
+      "end": "2027-01-27T20:00:00-05:00",
+      "start": "2027-01-27T17:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "5db980fc4659f401fdc0c41b78b1ba74b17cd1246131be95732d346a440a8529",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "389_147": {
+    "event": {
+      "end": "2027-01-29T20:00:00-05:00",
+      "start": "2027-01-29T17:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "aa79476488bd78f8305df93b98467458cc0ccee39c264e94e87d6ebc5fb145c5",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "389_148": {
+    "event": {
+      "end": "2027-02-03T20:00:00-05:00",
+      "start": "2027-02-03T17:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "970a83db1b496c4a1c7fc09d40e030734ca0771cfa4d7af1e575cc588801a786",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "389_149": {
+    "event": {
+      "end": "2027-02-05T20:00:00-05:00",
+      "start": "2027-02-05T17:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "fd5a365c580cda0254548ca583858f9dd27fa9b292e02d2e4a449c722190b9cc",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
   "389_15": {
     "event": {
       "end": "2025-10-24T20:00:00-04:00",
@@ -5799,6 +5919,46 @@
     "published": "2026-12-01T18:40:02-05:00",
     "sequence": 0
   },
+  "391_71": {
+    "event": {
+      "end": "2027-01-13T18:00:00-05:00",
+      "start": "2027-01-13T17:00:00-05:00",
+      "title": "Water Aerobics"
+    },
+    "fingerprint": "cf5910a905ebb2bc9a8f443aabca1fc67b2e021afddcfeaa8bbfa71300b56ccd",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "391_72": {
+    "event": {
+      "end": "2027-01-20T18:00:00-05:00",
+      "start": "2027-01-20T17:00:00-05:00",
+      "title": "Water Aerobics"
+    },
+    "fingerprint": "0e21cc73cea00eac4b8aaeec795fe2e7564b0089c5a33530aac9043d2ba8a31e",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "391_73": {
+    "event": {
+      "end": "2027-01-27T18:00:00-05:00",
+      "start": "2027-01-27T17:00:00-05:00",
+      "title": "Water Aerobics"
+    },
+    "fingerprint": "6ffba6ded82b62cfadba1fce428f2e661f09acb5902bdb17dccfebf3fafc633a",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "391_74": {
+    "event": {
+      "end": "2027-02-03T18:00:00-05:00",
+      "start": "2027-02-03T17:00:00-05:00",
+      "title": "Water Aerobics"
+    },
+    "fingerprint": "2e26c437420eeb546152bc419d92a93d0fb1c8a9b132e0867444d458ae430e19",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
   "391_8": {
     "event": {
       "end": "2025-10-29T18:00:00-04:00",
@@ -6379,6 +6539,46 @@
     "published": "2026-12-01T18:40:02-05:00",
     "sequence": 0
   },
+  "393_71": {
+    "event": {
+      "end": "2027-01-13T19:45:00-05:00",
+      "start": "2027-01-13T18:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "f08c15e80161e6eeeac8838664b17ce4e5a62f1245d7c8c9be626e064faa4da4",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "393_72": {
+    "event": {
+      "end": "2027-01-20T19:45:00-05:00",
+      "start": "2027-01-20T18:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "33a4506cd6525cca8cc6ada441cc772bc40467338cc552f32c8ad7cca0413771",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "393_73": {
+    "event": {
+      "end": "2027-01-27T19:45:00-05:00",
+      "start": "2027-01-27T18:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "4f197ecb60becbf05db52c419ae4fe46b4ea673e6e03897317aad5fd4eac49de",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "393_74": {
+    "event": {
+      "end": "2027-02-03T19:45:00-05:00",
+      "start": "2027-02-03T18:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "d13740143862a6dd8e1eb9501af5e8c95a570393fb7d11055726927d0f074c7b",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
   "393_8": {
     "event": {
       "end": "2025-10-29T19:45:00-04:00",
@@ -6957,6 +7157,46 @@
     },
     "fingerprint": "312fca0d6dd8300ca6f9f46f8a7343d6123070ec6fc258c44bec67fb0d826fef",
     "published": "2026-12-01T18:40:02-05:00",
+    "sequence": 0
+  },
+  "394_71": {
+    "event": {
+      "end": "2027-01-15T19:45:00-05:00",
+      "start": "2027-01-15T17:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "fc724f72872274e9769d085b6a74ecc0061302ff6213cc07c2360ef2a1dcf7b5",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "394_72": {
+    "event": {
+      "end": "2027-01-22T19:45:00-05:00",
+      "start": "2027-01-22T17:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "2c90cb1bdbc676b083f205ab2399a2b9a7f8e5837c96e8449b905ab089689537",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "394_73": {
+    "event": {
+      "end": "2027-01-29T19:45:00-05:00",
+      "start": "2027-01-29T17:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "844e50a23e89d5d0ce2754a32c0befaa15f7e4698f72cf6356331d1ce5a216f6",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "394_74": {
+    "event": {
+      "end": "2027-02-05T19:45:00-05:00",
+      "start": "2027-02-05T17:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "0e106de448c44ba3fb43ef66f6df067519946732890952312ffe3ccc0ea54aa5",
+    "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   },
   "394_8": {
@@ -7669,6 +7909,46 @@
     "published": "2026-12-01T18:40:02-05:00",
     "sequence": 0
   },
+  "395_71": {
+    "event": {
+      "end": "2027-01-16T17:00:00-05:00",
+      "start": "2027-01-16T10:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "107a9419d118a898922fe56e95bf3b9301d637bfd1cb73f359e9638f87d593a4",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "395_72": {
+    "event": {
+      "end": "2027-01-23T17:00:00-05:00",
+      "start": "2027-01-23T10:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "efa0198cc8c52ec7a58769b4429eb3339c6fd8c4c1d8eb10c4dba33f102cbef4",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "395_73": {
+    "event": {
+      "end": "2027-01-30T17:00:00-05:00",
+      "start": "2027-01-30T10:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "4b41502094c1cc628b69537f6bea59d7f47cc8c9b34ddc5b1595fea4e6bba383",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "395_74": {
+    "event": {
+      "end": "2027-02-06T17:00:00-05:00",
+      "start": "2027-02-06T10:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "508dafd26c938cb053f4a4a91a2e067a0a79c608eb4cc20a672883a16cfa62c0",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
   "395_8": {
     "event": {
       "end": "2025-11-01T17:00:00-04:00",
@@ -8217,6 +8497,46 @@
     },
     "fingerprint": "1a1bf150a74dffea9260c0ebb6d172ecba6b5ef53d0c45e079752acd90403db0",
     "published": "2026-12-01T18:40:02-05:00",
+    "sequence": 0
+  },
+  "396_71": {
+    "event": {
+      "end": "2027-01-16T11:00:00-05:00",
+      "start": "2027-01-16T10:00:00-05:00",
+      "title": "Water Aerobics"
+    },
+    "fingerprint": "15d07eb2bc81fdb802bd0cede37ac666a63ed9963f228b008a693e77297af84f",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "396_72": {
+    "event": {
+      "end": "2027-01-23T11:00:00-05:00",
+      "start": "2027-01-23T10:00:00-05:00",
+      "title": "Water Aerobics"
+    },
+    "fingerprint": "a7f71c3890293f3b010932998e34de524fd1ea692cf80d3e299d73dc3309de33",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "396_73": {
+    "event": {
+      "end": "2027-01-30T11:00:00-05:00",
+      "start": "2027-01-30T10:00:00-05:00",
+      "title": "Water Aerobics"
+    },
+    "fingerprint": "050487a83ed5d41ee7c8c7a4bdc6e99d981aa5bb1e5cdb574a0b6f5c0016f448",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "396_74": {
+    "event": {
+      "end": "2027-02-06T11:00:00-05:00",
+      "start": "2027-02-06T10:00:00-05:00",
+      "title": "Water Aerobics"
+    },
+    "fingerprint": "a47d6670a90253f6ad6ed68c78b2afe88a4ad31fdb09316f38ce0d45240055f6",
+    "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   },
   "396_8": {
@@ -8929,6 +9249,46 @@
     "published": "2026-12-01T18:40:02-05:00",
     "sequence": 0
   },
+  "397_71": {
+    "event": {
+      "end": "2027-01-16T16:45:00-05:00",
+      "start": "2027-01-16T11:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "d999a5f17ad3f0e1659614bee0b7c2678084ef8f1bfd4a1658e1a2123ad749ab",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "397_72": {
+    "event": {
+      "end": "2027-01-23T16:45:00-05:00",
+      "start": "2027-01-23T11:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "ad653bd7bcb9f87bde5b99a86a13c16ea90bb94709a16cde198d7484f21323c9",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "397_73": {
+    "event": {
+      "end": "2027-01-30T16:45:00-05:00",
+      "start": "2027-01-30T11:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "f3080274ab9fbdd79543d8f02e8b12b90c2d9c1e7094700144c08b1ff387fd50",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "397_74": {
+    "event": {
+      "end": "2027-02-06T16:45:00-05:00",
+      "start": "2027-02-06T11:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "0ce8cd0f852ac95d61e8b5c4c1c87fec624042cd43a9f735e1b3db5ef1141ec5",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
   "397_8": {
     "event": {
       "end": "2025-11-01T16:45:00-04:00",
@@ -9467,6 +9827,46 @@
     },
     "fingerprint": "e9c47e4bcc1e156efe16758b07ce58ada76321c7c1353f464db1594f0ab88314",
     "published": "2026-10-08T13:30:16-04:00",
+    "sequence": 0
+  },
+  "398_70": {
+    "event": {
+      "end": "2027-01-10T17:00:00-05:00",
+      "start": "2027-01-10T11:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "1ad9b6dcd4a2bf25dcd0301aadb0bf9ca0af03e0bb0346eb0dd377b1584eb50c",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "398_71": {
+    "event": {
+      "end": "2027-01-17T17:00:00-05:00",
+      "start": "2027-01-17T11:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "111e1cf5c2a1965a09c9d972d1aedf89102ed4b30c6d9545f32ec239adad8b9a",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "398_72": {
+    "event": {
+      "end": "2027-01-24T17:00:00-05:00",
+      "start": "2027-01-24T11:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "28f847baaaeb918425813da879fed6ed7e4746d52b37988af3bc40d61a66bb98",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "398_73": {
+    "event": {
+      "end": "2027-01-31T17:00:00-05:00",
+      "start": "2027-01-31T11:00:00-05:00",
+      "title": "Recreation Center Building Hours"
+    },
+    "fingerprint": "acbd6b130241d82200f24ccefa52619e931701f3b66f32bcad1f80e8059fd6eb",
+    "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   },
   "398_8": {
@@ -10009,6 +10409,46 @@
     "published": "2026-10-08T13:30:16-04:00",
     "sequence": 0
   },
+  "399_70": {
+    "event": {
+      "end": "2027-01-10T16:45:00-05:00",
+      "start": "2027-01-10T11:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "c34d9fd473ab8ed6be348f0aa0b00d99499046f23fae012f55169e6446ec95ae",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "399_71": {
+    "event": {
+      "end": "2027-01-17T16:45:00-05:00",
+      "start": "2027-01-17T11:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "0afc7af6446144c6a1982b8284bf667fe4901a804329ce5fb835de1f32003e0a",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "399_72": {
+    "event": {
+      "end": "2027-01-24T16:45:00-05:00",
+      "start": "2027-01-24T11:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "7cc2224b57db76acf3a0053307aea508a712f5a821d1250aaa75c04cb708c018",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "399_73": {
+    "event": {
+      "end": "2027-01-31T16:45:00-05:00",
+      "start": "2027-01-31T11:00:00-05:00",
+      "title": "Open Swim"
+    },
+    "fingerprint": "721932f393f210ef6f77fe36e351fd4098af0f8a82dbaf0903c4bf21ab78c888",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
   "399_8": {
     "event": {
       "end": "2025-11-02T16:45:00-05:00",
@@ -10167,6 +10607,16 @@
     },
     "fingerprint": "ca3d2a1f699cd4828dfad3506c948c0d312383f74b5960869dd9c14141aad446",
     "published": "2026-12-01T18:40:02-05:00",
+    "sequence": 0
+  },
+  "420_13": {
+    "event": {
+      "end": "2027-02-06T10:00:00-05:00",
+      "start": "2027-02-06T09:00:00-05:00",
+      "title": "ARC Committee Meeting"
+    },
+    "fingerprint": "12a8e0e427e29647e4f3dae766daf42dafbf557dd2ba179734b055ff77ad0e2f",
+    "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   },
   "420_2": {
@@ -12399,6 +12849,86 @@
     "published": "2026-12-01T18:40:02-05:00",
     "sequence": 0
   },
+  "46_300": {
+    "event": {
+      "end": "2027-01-11T10:00:00-05:00",
+      "start": "2027-01-11T09:00:00-05:00",
+      "title": "Stretch & Walk Exercise by Video"
+    },
+    "fingerprint": "a014396ace022dc1a005134d6423e566b0f3d9a64e808539bfb256ba0a1d3c0e",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "46_301": {
+    "event": {
+      "end": "2027-01-14T10:00:00-05:00",
+      "start": "2027-01-14T09:00:00-05:00",
+      "title": "Stretch & Walk Exercise by Video"
+    },
+    "fingerprint": "be3383e5959c5de6f61fc01cdf2b4139d46d9c28f11d69eef2fa84967f4658ba",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "46_302": {
+    "event": {
+      "end": "2027-01-18T10:00:00-05:00",
+      "start": "2027-01-18T09:00:00-05:00",
+      "title": "Stretch & Walk Exercise by Video"
+    },
+    "fingerprint": "eaf299fa004d8f55e53dc6250cb2dc337e1a5649aedba73a2147bd544cc7122e",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "46_303": {
+    "event": {
+      "end": "2027-01-21T10:00:00-05:00",
+      "start": "2027-01-21T09:00:00-05:00",
+      "title": "Stretch & Walk Exercise by Video"
+    },
+    "fingerprint": "f0f58f73d3ca6adbe7c7fbd475bd016d7fa36cf7699bda51bba94a617acb2def",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "46_304": {
+    "event": {
+      "end": "2027-01-25T10:00:00-05:00",
+      "start": "2027-01-25T09:00:00-05:00",
+      "title": "Stretch & Walk Exercise by Video"
+    },
+    "fingerprint": "3479bc6095d45394f9699d3bbf1d52dcb179226f7cdfbedb60096f4effa209eb",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "46_305": {
+    "event": {
+      "end": "2027-01-28T10:00:00-05:00",
+      "start": "2027-01-28T09:00:00-05:00",
+      "title": "Stretch & Walk Exercise by Video"
+    },
+    "fingerprint": "54c4f9d393f15de45745f96b2d09295ade1f70fad4130fbe891e0fba68fce653",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "46_306": {
+    "event": {
+      "end": "2027-02-01T10:00:00-05:00",
+      "start": "2027-02-01T09:00:00-05:00",
+      "title": "Stretch & Walk Exercise by Video"
+    },
+    "fingerprint": "fb60f40c2b8fdd4330f6a6b2d3b58179212add4c44fa25bcb0f664daf77a57c9",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "46_307": {
+    "event": {
+      "end": "2027-02-04T10:00:00-05:00",
+      "start": "2027-02-04T09:00:00-05:00",
+      "title": "Stretch & Walk Exercise by Video"
+    },
+    "fingerprint": "540f0f12bb326429febeecd0e1e09fd6b571523c150cac04826c2da23fb9a856",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
   "470": {
     "event": {
       "end": "2026-01-14T20:00:00-05:00",
@@ -13147,6 +13677,46 @@
     },
     "fingerprint": "fec9b7a4ac40518d4c3438623aa58057e0c2fcb6a990c5a155929b7566a285f6",
     "published": "2026-12-01T18:40:02-05:00",
+    "sequence": 0
+  },
+  "50_150": {
+    "event": {
+      "end": "2027-01-13T14:00:00-05:00",
+      "start": "2027-01-13T12:30:00-05:00",
+      "title": "BBLCA Yarners Group"
+    },
+    "fingerprint": "8d8b148f5259c75e1341da03d74155b9b3e10d7507d881e05c64b02d20f7e9ff",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "50_151": {
+    "event": {
+      "end": "2027-01-20T14:00:00-05:00",
+      "start": "2027-01-20T12:30:00-05:00",
+      "title": "BBLCA Yarners Group"
+    },
+    "fingerprint": "51e41508b87bfc46f15e10861fd63b4161057264c885dc423f1729bee74e9ee9",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "50_152": {
+    "event": {
+      "end": "2027-01-27T14:00:00-05:00",
+      "start": "2027-01-27T12:30:00-05:00",
+      "title": "BBLCA Yarners Group"
+    },
+    "fingerprint": "8647e9bbaec7e59df3a40b6b0ec454f7b7d7fcbe3fe9749d31610f6220f52441",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "50_153": {
+    "event": {
+      "end": "2027-02-03T14:00:00-05:00",
+      "start": "2027-02-03T12:30:00-05:00",
+      "title": "BBLCA Yarners Group"
+    },
+    "fingerprint": "585424d444f3811c8fb19662bda25d04d30274edb2562f519e0a3035cf293f7b",
+    "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   },
   "50_79": {
@@ -14779,6 +15349,86 @@
     "published": "2026-12-01T18:40:02-05:00",
     "sequence": 0
   },
+  "51_300": {
+    "event": {
+      "end": "2027-01-11T11:00:00-05:00",
+      "start": "2027-01-11T10:00:00-05:00",
+      "title": "Line Dancing"
+    },
+    "fingerprint": "9a11c38b3cdb766cb1f2aa8ca55d775736542e2ead63dee08054a47e2845453a",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "51_301": {
+    "event": {
+      "end": "2027-01-14T11:00:00-05:00",
+      "start": "2027-01-14T10:00:00-05:00",
+      "title": "Line Dancing"
+    },
+    "fingerprint": "2ca083e7c5bac4f63a10407ff6580026551b294201620cea38c8fb694c15cd47",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "51_302": {
+    "event": {
+      "end": "2027-01-18T11:00:00-05:00",
+      "start": "2027-01-18T10:00:00-05:00",
+      "title": "Line Dancing"
+    },
+    "fingerprint": "bc971cf365bcf171401f1751b92786f86b83167146e65da57e2bf5cad0040577",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "51_303": {
+    "event": {
+      "end": "2027-01-21T11:00:00-05:00",
+      "start": "2027-01-21T10:00:00-05:00",
+      "title": "Line Dancing"
+    },
+    "fingerprint": "9fb31f326165f8a07f1d0767225296d514713c5edb9fa4e1bed47cc92ffc0024",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "51_304": {
+    "event": {
+      "end": "2027-01-25T11:00:00-05:00",
+      "start": "2027-01-25T10:00:00-05:00",
+      "title": "Line Dancing"
+    },
+    "fingerprint": "3bcd9085654b1ef8dc1f30c43cca933527d58da7a07e5b531f2b3624d5c7c9d6",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "51_305": {
+    "event": {
+      "end": "2027-01-28T11:00:00-05:00",
+      "start": "2027-01-28T10:00:00-05:00",
+      "title": "Line Dancing"
+    },
+    "fingerprint": "82fcae6a6284b9ec619001ab48faa26656f8bf87aba625d506b0e3dd09ff3cc1",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "51_306": {
+    "event": {
+      "end": "2027-02-01T11:00:00-05:00",
+      "start": "2027-02-01T10:00:00-05:00",
+      "title": "Line Dancing"
+    },
+    "fingerprint": "213c9402a29086468d8cd79156eea17ae7a34ee7edb7082932d016fc45c65eae",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "51_307": {
+    "event": {
+      "end": "2027-02-04T11:00:00-05:00",
+      "start": "2027-02-04T10:00:00-05:00",
+      "title": "Line Dancing"
+    },
+    "fingerprint": "651d65da8c0f6309b7041f61892d41cea2c0afaa74e73576037dd5d91e550f0d",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
   "52_100": {
     "event": {
       "end": "2026-01-28T15:00:00-05:00",
@@ -15277,6 +15927,46 @@
     },
     "fingerprint": "314cdb0b69ba1baecf6e8895d3c33818f8cba36aa7bfab4519ee01f995fd8a27",
     "published": "2026-12-01T18:40:02-05:00",
+    "sequence": 0
+  },
+  "52_150": {
+    "event": {
+      "end": "2027-01-13T15:00:00-05:00",
+      "start": "2027-01-13T13:00:00-05:00",
+      "title": "Mahjong Group"
+    },
+    "fingerprint": "bd814c1a92a1d78ddb84f8996f196ebe5154e3410946788c2868cbe6bc3613b3",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "52_151": {
+    "event": {
+      "end": "2027-01-20T15:00:00-05:00",
+      "start": "2027-01-20T13:00:00-05:00",
+      "title": "Mahjong Group"
+    },
+    "fingerprint": "01b5986967407e8e1872a437673854f5ae23102c555c511180584a3102b533f4",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "52_152": {
+    "event": {
+      "end": "2027-01-27T15:00:00-05:00",
+      "start": "2027-01-27T13:00:00-05:00",
+      "title": "Mahjong Group"
+    },
+    "fingerprint": "271effe992de90e187d49b75d7e9e55c3bbdd1373f92efa3c3e2cf1d7eab0d1d",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "52_153": {
+    "event": {
+      "end": "2027-02-03T15:00:00-05:00",
+      "start": "2027-02-03T13:00:00-05:00",
+      "title": "Mahjong Group"
+    },
+    "fingerprint": "3ec1f63935aee19a6ea5a84386d2c1414511e442905e797a21656cd2c9f870e8",
+    "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   },
   "52_79": {
@@ -15987,6 +16677,46 @@
     },
     "fingerprint": "daf4f8f04b2c74f7cc260801272d72788c150d416f0086f06c38a39438f805e2",
     "published": "2026-12-01T18:40:02-05:00",
+    "sequence": 0
+  },
+  "53_150": {
+    "event": {
+      "end": "2027-01-13T14:00:00-05:00",
+      "start": "2027-01-13T13:00:00-05:00",
+      "title": "Art Workshop"
+    },
+    "fingerprint": "ec84d0ae1d3c38a269fe5bc41ad865b6aabad3b8a18cdf7f1c7cdbde8b39a019",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "53_151": {
+    "event": {
+      "end": "2027-01-20T14:00:00-05:00",
+      "start": "2027-01-20T13:00:00-05:00",
+      "title": "Art Workshop"
+    },
+    "fingerprint": "1946a8fb517ba7677bc82fa4bbaba689b412a745af916151551137f548bcec07",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "53_152": {
+    "event": {
+      "end": "2027-01-27T14:00:00-05:00",
+      "start": "2027-01-27T13:00:00-05:00",
+      "title": "Art Workshop"
+    },
+    "fingerprint": "6130dc6c511d52afc68b228829fd3695273fba3448f1e342adea6beddb9f31ad",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "53_153": {
+    "event": {
+      "end": "2027-02-03T14:00:00-05:00",
+      "start": "2027-02-03T13:00:00-05:00",
+      "title": "Art Workshop"
+    },
+    "fingerprint": "9c81a2d0596e59140cb4f3e730f313e421af1ff8612b8034dc7db899466d91f0",
+    "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   },
   "53_79": {
@@ -18189,6 +18919,46 @@
     "published": "2026-11-19T13:57:36-05:00",
     "sequence": 0
   },
+  "840": {
+    "event": {
+      "end": "2027-01-20T20:00:00-05:00",
+      "start": "2027-01-20T17:00:00-05:00",
+      "title": "Soup Night"
+    },
+    "fingerprint": "e840f79b3ed5ba5918d306eec7db3dd652d12f8e5b74a93efdc119becd7513d5",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "845": {
+    "event": {
+      "end": "2027-01-10T11:00:00-05:00",
+      "start": "2027-01-10T10:00:00-05:00",
+      "title": "Yoga"
+    },
+    "fingerprint": "625ae0cbbb014fc2c60ce07722cef8f418e1449d83524205129cb2044070c761",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "846": {
+    "event": {
+      "end": "2027-01-25T14:00:00-05:00",
+      "start": "2027-01-25T12:00:00-05:00",
+      "title": "Kid's Crafternoon"
+    },
+    "fingerprint": "decf375f9dd50f9074986d9bf2ae9541d5a6e7ce05494e69341fc773107f8808",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
+  "851": {
+    "event": {
+      "end": "2027-01-16T14:30:00-05:00",
+      "start": "2027-01-16T13:00:00-05:00",
+      "title": "Polar Plunge"
+    },
+    "fingerprint": "6d4f529def3aaa993dacb76bb53238aa9f7a69104e76eba9170607d4372c94bc",
+    "published": "2027-01-01T01:53:04-05:00",
+    "sequence": 0
+  },
   "855": {
     "event": {
       "end": "2026-12-24T17:00:00-05:00",
@@ -18257,6 +19027,16 @@
     },
     "fingerprint": "2169fc758e2ab756185ce99dd5b30bf443ea4e9176c57b4dd37598821a6534ad",
     "published": "2026-12-03T14:53:01-05:00",
+    "sequence": 0
+  },
+  "893_0": {
+    "event": {
+      "end": "2027-01-16T12:00:00-05:00",
+      "start": "2027-01-16T09:00:00-05:00",
+      "title": "Board of Director's Meeting"
+    },
+    "fingerprint": "a29110825a6e2d9a62f9e204224220c754196ae26501e0746d8539377684e277",
+    "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   }
 }

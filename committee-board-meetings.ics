@@ -1311,4 +1311,64 @@ DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
  ebaxis.com/bblca/calendar/
 URL:https://bblca.cincwebaxis.com/bblca/calendar/
 END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:2417adf4-a6c6-5e10-8041-bc1f8b93d990
+DTSTAMP:20270101T065304Z
+LAST-MODIFIED:20270101T065304Z
+SEQUENCE:0
+DTSTART:20270116T140000Z
+DTEND:20270116T170000Z
+SUMMARY:Board of Director's Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:8b378831-eae9-5517-908d-8ad680a81539
+DTSTAMP:20270101T065304Z
+LAST-MODIFIED:20270101T065304Z
+SEQUENCE:0
+DTSTART:20270116T170000Z
+DTEND:20270116T180000Z
+SUMMARY:Rental Committee Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:531246d2-4d24-570a-9591-396446e47ddc
+DTSTAMP:20270101T065304Z
+LAST-MODIFIED:20270101T065304Z
+SEQUENCE:0
+DTSTART:20270123T140000Z
+DTEND:20270123T150000Z
+SUMMARY:Community Focus Committee Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:717baf71-2e09-53ea-8547-20d2cbea074d
+DTSTAMP:20270101T065304Z
+LAST-MODIFIED:20270101T065304Z
+SEQUENCE:0
+DTSTART:20270206T140000Z
+DTEND:20270206T150000Z
+SUMMARY:ARC Committee Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:urn:uuid:001fa6a6-bc2e-5c97-9437-02f0bec9cd5f
+DTSTAMP:20270101T065304Z
+LAST-MODIFIED:20270101T065304Z
+SEQUENCE:0
+DTSTART:20270206T160000Z
+DTEND:20270206T170000Z
+SUMMARY:Recreation Committee Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
 END:VCALENDAR
