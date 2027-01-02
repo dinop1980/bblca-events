@@ -39,6 +39,16 @@
     "published": "2027-01-01T01:53:04-05:00",
     "sequence": 0
   },
+  "1094": {
+    "event": {
+      "end": "2027-01-06T21:00:00-05:00",
+      "start": "2027-01-06T19:00:00-05:00",
+      "title": "SPC Committee Meeting"
+    },
+    "fingerprint": "d144fa4b08179a8187a2f6714dd222830be7b9a2efca621be473c5b79e1e3a16",
+    "published": "2027-01-02T11:05:36-05:00",
+    "sequence": 0
+  },
   "195_10": {
     "event": {
       "end": "2025-11-18T16:00:00-05:00",

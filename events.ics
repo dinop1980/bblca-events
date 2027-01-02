@@ -21808,6 +21808,18 @@ DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
 URL:https://bblca.cincwebaxis.com/bblca/calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:urn:uuid:73a5cae9-8a17-58a9-8b6d-6a98e7abd299
+DTSTAMP:20270102T160536Z
+LAST-MODIFIED:20270102T160536Z
+SEQUENCE:0
+DTSTART:20270107T000000Z
+DTEND:20270107T020000Z
+SUMMARY:SPC Committee Meeting
+DESCRIPTION:See the BBLCA calendar for current details: https://bblca.cincw
+ ebaxis.com/bblca/calendar/
+URL:https://bblca.cincwebaxis.com/bblca/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:urn:uuid:03df0a02-2e46-5e69-a6ac-8a3ef0d24a86
 DTSTAMP:20261201T234002Z
 LAST-MODIFIED:20261201T234002Z
